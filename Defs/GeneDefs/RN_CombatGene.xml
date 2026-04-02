@@ -8,6 +8,7 @@
 
     <iconPath>UI/Icons/Genes/Gene_StrongMeleeDamage</iconPath>
     <displayCategory>ComboGenes</displayCategory>
+    <displayOrderInCategory>10</displayOrderInCategory>
 
     <statFactors>
       <MeleeDamageFactor>1.5</MeleeDamageFactor>

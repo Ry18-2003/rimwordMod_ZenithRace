@@ -9,7 +9,7 @@
     <iconPath>Genes/RN_Love</iconPath>
 
     <displayCategory>ComboGenes</displayCategory>
-    <displayOrderInCategory>100</displayOrderInCategory>
+    <displayOrderInCategory>20</displayOrderInCategory>
 
     <modExtensions>
       <li Class="VEF.Genes.GeneExtension">
@@ -44,14 +44,14 @@
 
   <GeneDef>
     <defName>RN_TheEndLineage2</defName>
-    <label>The End of the Lineage (EXTRA)</label>
+    <label>The End of the Lineage (EX)</label>
     <description>Carriers have strong sexual drive but reduced reproductive success.</description>
 
     <geneClass>Verse.Gene_PsychicBonding</geneClass>
     <iconPath>Genes/RN_Love</iconPath>
 
     <displayCategory>ComboGenes</displayCategory>
-    <displayOrderInCategory>100</displayOrderInCategory>
+    <displayOrderInCategory>21</displayOrderInCategory>
 
     <modExtensions>
       <li Class="VEF.Genes.GeneExtension">

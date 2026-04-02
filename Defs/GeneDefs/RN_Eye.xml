@@ -6,6 +6,7 @@
         <iconPath>UI/Icons/Genes/Gene_Darkvision</iconPath>
         <description>Enhanced eyes</description>
         <displayCategory>ComboGenes</displayCategory>
+        <displayOrderInCategory>12</displayOrderInCategory>
         <biostatCpx>1</biostatCpx>
         <biostatMet>-1</biostatMet>
         <exclusionTags>

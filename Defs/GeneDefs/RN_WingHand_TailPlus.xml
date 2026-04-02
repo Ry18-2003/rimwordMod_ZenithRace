@@ -6,11 +6,15 @@
         <label>evo primate (extra wings)</label>
         <description>The bearer possesses elongated fingers, an agile tail, and a set of glidewings. These functions as extra limbs and stabilizers, significantly increasing manipulation and mobility.</description>
         
-        <iconPath>Genes/RN_EVO</iconPath>
+        <iconPath>Genes/RN_Wings</iconPath>
         <iconColor>(0.8, 0.8, 0.8)</iconColor>
-        <displayCategory>ComboGenes</displayCategory>        
+
+        <displayCategory>ComboGenes</displayCategory>
+        <displayOrderInCategory>31</displayOrderInCategory>
+
         <biostatCpx>2</biostatCpx>
         <biostatMet>-3</biostatMet>
+
         <capMods>
             <li>
                 <capacity>Manipulation</capacity>
@@ -119,11 +123,15 @@
         <label>evo primate (extra small wings)</label>
         <description>The bearer possesses elongated fingers, an agile tail, and a set of glidewings. These functions as extra limbs and stabilizers, significantly increasing manipulation and mobility.</description>
         
-        <iconPath>Genes/RN_EVO</iconPath>
+        <iconPath>Genes/RN_SmallWings</iconPath>
         <iconColor>(0.8, 0.8, 0.8)</iconColor>
-        <displayCategory>ComboGenes</displayCategory>        
+
+        <displayCategory>ComboGenes</displayCategory>
+        <displayOrderInCategory>32</displayOrderInCategory>
+
         <biostatCpx>2</biostatCpx>
         <biostatMet>-3</biostatMet>
+
         <capMods>
             <li>
                 <capacity>Manipulation</capacity>
@@ -235,7 +243,7 @@
         <iconPath>Genes/RN_EVO</iconPath>
         <iconColor>(0.8, 0.8, 0.8)</iconColor>
         <displayCategory>ComboGenes</displayCategory>
-        <displayOrderInCategory>500</displayOrderInCategory>
+        <displayOrderInCategory>30</displayOrderInCategory>
         
         <biostatCpx>2</biostatCpx>
         <biostatMet>-3</biostatMet>

@@ -6,7 +6,7 @@
     <iconPath>UI/Icons/Genes/GM_KeenReflexes</iconPath>
     <description>Carriers of this gene have keen reflexes.</description>
     <displayCategory>ComboGenes</displayCategory>
-    <displayOrderInCategory>63</displayOrderInCategory>
+    <displayOrderInCategory>11</displayOrderInCategory>
     <biostatMet>-2</biostatMet>
     <biostatCpx>2</biostatCpx>
 	<statOffsets>

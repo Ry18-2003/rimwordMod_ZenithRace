@@ -7,7 +7,7 @@
 		<description>Carriers of this gene are shoddy miners and yield fewer minerals from stone.</description>
 		<iconPath>Genes/Gene_AwfulMining</iconPath>
 		<displayCategory>ComboGenes</displayCategory>
-		<displayOrderInCategory>5001</displayOrderInCategory>
+        <displayOrderInCategory>100</displayOrderInCategory>
 		<selectionWeight>0</selectionWeight>
         <aptitudes>
             <Mining>-6</Mining>
@@ -28,7 +28,7 @@
 		<description>Carriers of this gene believe that shooting is more of an art than a skill. They will "admire" the target a little longer before shooting. Occasionally they will "miss" a shot to observe the target's reaction.</description>
 		<iconPath>Genes/Gene_AwfulShooting</iconPath>
 		<displayCategory>ComboGenes</displayCategory>
-		<displayOrderInCategory>5002</displayOrderInCategory>
+		<displayOrderInCategory>101</displayOrderInCategory>
 
 		<aptitudes>
 			<Shooting>-2</Shooting>

@@ -5,6 +5,8 @@
     <label>cell stability</label>
     <description>Carriers of this gene need more metabolic energy to stay alive due to telomeric safeguards that promote stability in their cell-replication machinery.</description>
     <displayCategory>ComboGenes</displayCategory>
+    <displayOrderInCategory>90</displayOrderInCategory>
+
     <iconPath>Genes/RN_Gene_Stability</iconPath>
     <biostatCpx>-4</biostatCpx>
     <biostatMet>2</biostatMet>
@@ -20,7 +22,9 @@
     <label>pureblood</label>
     <description>This genetic condition is the result of a pure, undiluted lineage.</description>
     <iconPath>Genes/RN_PureBlood</iconPath>
-    <displayCategory>ComboGenes</displayCategory>
+    <displayCategory>ComboGenes</displayCategory>\
+    <displayOrderInCategory>91</displayOrderInCategory>
+
     <biostatCpx>-8</biostatCpx>
     <biostatMet>2</biostatMet>
 

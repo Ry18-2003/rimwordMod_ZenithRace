@@ -8,7 +8,8 @@
         <description>Individuals with this gene are far less adaptable to temperature changes.</description>
         <iconPath>Genes/RN_IntolerantTemp</iconPath>
         <displayCategory>ComboGenes</displayCategory>
-        
+        <displayOrderInCategory>40</displayOrderInCategory>
+
         <statOffsets>
             <ComfyTemperatureMin>5</ComfyTemperatureMin>
             <ComfyTemperatureMax>-5</ComfyTemperatureMax>
@@ -35,7 +36,8 @@
         <description>Individuals with this gene are far less adaptable to temperature changes.</description>
         <iconPath>Genes/RN_IntolerantTemp</iconPath>
         <displayCategory>ComboGenes</displayCategory>
-        
+        <displayOrderInCategory>41</displayOrderInCategory>
+
         <statOffsets>
             <ComfyTemperatureMin>10</ComfyTemperatureMin>
             <ComfyTemperatureMax>-10</ComfyTemperatureMax>
@@ -63,7 +65,7 @@
         <iconPath>Genes/RN_Efficient</iconPath>
     
         <displayCategory>ComboGenes</displayCategory>
-        <displayOrderInCategory>60</displayOrderInCategory>
+        <displayOrderInCategory>50</displayOrderInCategory>
         
         <biostatCpx>1</biostatCpx>
         <biostatMet>-1</biostatMet>
@@ -85,7 +87,7 @@
         <iconPath>UI/Icons/Genes/Gene_FastLearning</iconPath>
         
         <displayCategory>ComboGenes</displayCategory>
-        <displayOrderInCategory>20</displayOrderInCategory>
+        <displayOrderInCategory>60</displayOrderInCategory>
         
         <statOffsets> 
             <GlobalLearningFactor>0.5</GlobalLearningFactor>
@@ -103,7 +105,6 @@
         
         <exclusionTags>
             <li>VRE_SkillGenes</li>
-            <li>VRE_Curiosity</li>
             <li>Curiosity</li>
             <li>SkillGenes</li>
             <li>Learning</li>
@@ -141,7 +142,7 @@
         <description>Carriers of this gene are predisposed to pessimistic perceptions. They'll tend to interpret things negatively and have lower mood than others.</description>
         <iconPath>UI/Icons/Genes/Gene_Pessimist</iconPath>
         <displayCategory>ComboGenes</displayCategory>
-        <displayOrderInCategory>10</displayOrderInCategory>
+        <displayOrderInCategory>70</displayOrderInCategory>
         <biostatCpx>1</biostatCpx>
         <biostatMet>8</biostatMet>
         

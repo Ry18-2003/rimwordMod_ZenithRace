@@ -53,4 +53,30 @@
 		</genes>
 		<inheritable>true</inheritable>
 	</XenotypeDef>
+		<XenotypeDef MayRequire="Ludeon.RimWorld.Royalty">
+		<defName>RN_EX_Zeniths</defName>
+		<label>Psy Zeniths</label>
+		<description>The Psy Zeniths gave up some skills in order to evolve psychically, yet most are still masters of hand-to-hand combat, with good handling and mobility techniques. They have clear communication and possess one of the greatest learning capacities in the universe. However, they are poorly adapted to harsh climates, suffer from chronic unhappiness exacerbated by their psychic powers, and have a low reproduction rate. Inept at mining, they practically created DirtMole.</description>
+		<iconPath>XenotypeIcons/RN_PsyZenith</iconPath>
+		<genes>
+			<li>RN_TempWeakness</li>
+			<li>RN_HandsTailWings</li>
+			<li>RN_FoodEfficience</li>
+			<li>RN_HyperLearner</li>
+			<li>RN_Pessimist</li>
+			<li>RN_TheEndLineage</li>
+			<li>RN_Pugilist</li>
+			<li>RN_MiningYield_Low</li>
+			<li>RN_DisturbedShooter</li>
+			<li>RN_EVOPsylink</li>
+			<li>DarkVision</li> 
+			<li>AptitudeRemarkable_Melee</li> 
+            <li>AptitudeTerrible_Artistic</li>
+			<li>AptitudeTerrible_Mining</li>
+			<li>AptitudeStrong_Social</li>
+			<li>AptitudeStrong_Intellectual</li>
+			<li MayRequire="vanillaracesexpanded.genie">VRE_BlueBlood</li>
+		</genes>
+		<inheritable>true</inheritable>
+	</XenotypeDef>
 </Defs>

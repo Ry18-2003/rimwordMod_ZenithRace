@@ -3,7 +3,7 @@
     <!-- 2 -->
     <GeneDef>
         <defName>RN_HandsTailWings2</defName>
-        <label>evo primate (extra wings)</label>
+        <label>Ascended Form 1°</label>
         <description>The bearer possesses elongated fingers, an agile tail, and a set of glidewings. These functions as extra limbs and stabilizers, significantly increasing manipulation and mobility.</description>
         
         <iconPath>Genes/RN_Wings</iconPath>
@@ -120,7 +120,7 @@
 <!-- 3 -->
     <GeneDef>
         <defName>RN_HandsTailWings3</defName>
-        <label>evo primate (extra small wings)</label>
+        <label>Ascended Form 2°</label>
         <description>The bearer possesses elongated fingers, an agile tail, and a set of glidewings. These functions as extra limbs and stabilizers, significantly increasing manipulation and mobility.</description>
         
         <iconPath>Genes/RN_SmallWings</iconPath>
@@ -237,7 +237,7 @@
         <!-- Firts 1 -->
     <GeneDef>
         <defName>RN_HandsTailWings</defName>
-        <label>evo primate</label>
+        <label>Awakened Vessel</label>
         <description>The bearer possesses elongated fingers, an agile tail, and a set of glidewings. These functions as extra limbs and stabilizers, significantly increasing manipulation and mobility.</description>
         
         <iconPath>Genes/RN_EVO</iconPath>

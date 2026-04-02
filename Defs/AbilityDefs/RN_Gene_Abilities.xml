@@ -6,7 +6,7 @@
     <label>Leap</label>
     <description>Leap to a nearby location using powerful limbs and tail momentum.</description>
     <iconPath>UI/Abilities/RN_WingShortJump</iconPath>
-    <cooldownTicksRange>250</cooldownTicksRange>
+    <cooldownTicksRange>625</cooldownTicksRange>
 
     <verbProperties>
         <verbClass>Verb_CastAbilityJump</verbClass>
@@ -23,7 +23,7 @@
     <label>Leap</label>
     <description>Leap to a nearby location using powerful limbs and tail momentum.</description>
     <iconPath>UI/Abilities/RN_AWing</iconPath>
-    <cooldownTicksRange>625</cooldownTicksRange>
+    <cooldownTicksRange>1250</cooldownTicksRange>
 
     <verbProperties>
         <verbClass>Verb_CastAbilityJump</verbClass>

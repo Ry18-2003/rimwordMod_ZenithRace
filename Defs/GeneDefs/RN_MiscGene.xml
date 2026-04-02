@@ -28,6 +28,33 @@
         </symbolPack>
     </GeneDef>
 
+    <GeneDef>
+        <defName>RN_TempWeakness2</defName>
+        <label>intolerant to temperature (ex)</label>
+        <labelShortAdj>fragile</labelShortAdj>
+        <description>Individuals with this gene are far less adaptable to temperature changes.</description>
+        <iconPath>Genes/RN_IntolerantTemp</iconPath>
+        <displayCategory>ComboGenes</displayCategory>
+        
+        <statOffsets>
+            <ComfyTemperatureMin>10</ComfyTemperatureMin>
+            <ComfyTemperatureMax>-10</ComfyTemperatureMax>
+        </statOffsets>
+        
+        <exclusionTags>
+            <li>MinTemperature</li>
+            <li>MaxTemperature</li>
+        </exclusionTags>
+        
+        <biostatCpx>1</biostatCpx>
+        <biostatMet>5</biostatMet>
+        <symbolPack>
+            <prefixSymbols>
+                <li><symbol>warm</symbol></li>
+            </prefixSymbols>
+        </symbolPack>
+    </GeneDef>
+
     <!-- FOOD EFFICIENT -->
     <GeneDef>
         <defName>RN_FoodEfficience</defName>

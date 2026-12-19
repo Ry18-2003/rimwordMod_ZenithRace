@@ -3,7 +3,7 @@
   <GeneDef>
     <defName>RN_CoordinationReflex</defName>
     <label>Reflexes and coordination</label>
-    <iconPath>UI/Icons/Genes/GM_KeenReflexes</iconPath>
+    <iconPath>Genes/RN_Reflex</iconPath>
     <description>Carriers of this gene have keen reflexes.</description>
     <displayCategory>ComboGenes</displayCategory>
     <displayOrderInCategory>11</displayOrderInCategory>

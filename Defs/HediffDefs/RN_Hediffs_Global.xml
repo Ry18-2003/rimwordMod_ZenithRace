@@ -14,9 +14,8 @@
         <comps>
             <li Class="VEF.AnimalBehaviours.HediffCompProperties_Floating" />
         </comps>
-        <stages>
+            <stages>
             <li>
-                <everVisible>false</everVisible>
             </li>
         </stages>
     </HediffDef>
@@ -36,9 +35,8 @@
                 <rateInTicks>3000</rateInTicks>
             </li>
         </comps>
-            <stages>
+        <stages>
             <li>
-                <everVisible>false</everVisible>
             </li>
         </stages>
     </HediffDef>

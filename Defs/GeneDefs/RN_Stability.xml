@@ -22,7 +22,7 @@
     <label>pureblood</label>
     <description>This genetic condition is the result of a pure, undiluted lineage.</description>
     <iconPath>Genes/RN_PureBlood</iconPath>
-    <displayCategory>ComboGenes</displayCategory>\
+    <displayCategory>ComboGenes</displayCategory>
     <displayOrderInCategory>91</displayOrderInCategory>
 
     <biostatCpx>-8</biostatCpx>
